@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Attack Triage Classifier</title>
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Attack Triage Classifier" />
+  <meta property="og:description" content="A two-stage XGBoost pipeline that first detects attacks, then identifies which kind, trained on 6.66 million real NetFlow records. ~98% accuracy and 0.99 AUC at stage one." />
+  <meta property="og:image" content="https://dataglancer.com/figures/og_attack_triage.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="627" />
+  <meta property="og:url" content="https://dataglancer.com/attackidentifier.html" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="mecutoutcyber_favicon.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -194,11 +203,11 @@
     <div class="img-grid">
       <div class="img-block">
         <div class="img-title">F₁ Score by Attack Class</div>
-        <img src="attackidf1scores.png" alt="F1 Score by Class" />
+        <img src="attackidentifier/attackidf1scores.png" alt="F1 Score by Class" />
       </div>
       <div class="img-block">
         <div class="img-title">Two-Stage Classification Flow (Sankey)</div>
-        <img src="attackidsankey.png" alt="Two-Stage Classification Sankey Diagram" />
+        <img src="attackidentifier/attackidsankey.png" alt="Two-Stage Classification Sankey Diagram" />
       </div>
     </div>
   </div>
